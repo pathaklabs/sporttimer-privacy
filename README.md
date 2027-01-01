@@ -1,3 +1,3 @@
-# Sport Timer: privacy policy
+# Rundolo: privacy policy
 
 The page: https://pathaklabs.github.io/sporttimer-privacy/
